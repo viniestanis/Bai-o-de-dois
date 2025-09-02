@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Merriweather', serif;
+    background: #FDF6EC;
+    scroll-behavior: smooth;
+  }
+  .bolo{
+    height: 300px;
+  width: 300px;
+  border-radius: 30px;
+  display: block;       /* importante para margin auto funcionar */
+  margin: 20px auto;    /* centraliza horizontalmente */
+  
+  }
+
+  .barra {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #4B2E2B, #B22222);
+    color: #FDF6EC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    border-bottom: 4px solid #D2A679;
+    box-sizing: border-box;
+    z-index: 10;
+  }
+
+  .logo {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .cacto {
+    width: 6px;
+    height: 28px;
+    background: #D2A679;
+    position: relative;
+    margin-right: 10px;
+    border-radius: 3px;
+  }
+  .cacto::before,
+  .cacto::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 14px;
+    background: #D2A679;
+    border-radius: 3px;
+  }
+  .cacto::before {
+    left: -8px;
+    top: 6px;
+  }
+  .cacto::after {
+    right: -8px;
+    top: 10px;
+  }
+
+  nav {
+    display: flex;
+    gap: 16px;
+  }
+
+  nav a {
+    color: #FDF6EC;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+  }
+
+  nav a.active {
+    color: #D2A679; /* link ativo */
+  }
+
+  @media (max-width: 600px) {
+    .logo {
+      font-size: 16px;
+    }
+    nav a {
+      font-size: 13px;
+      padding: 4px;
+    }
+  }
+
+  main {
+    padding-top: 80px;
+  }
+
+  section {
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  #inicio { background: #FDF6EC; }
+  #receita { background: #FFF2E0; }
+  #historia { background: #FFE5D4; }
+
+  h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #4B2E2B;
+  }
+
+  p, li {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4B2E2B;
+  }
+
+  ul {
+    padding-left: 20px;
+  }
+
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="logo">
+    <div class="cacto"></div>
+    Baião de Dois
+  </div>
+  <nav>
+    <a href="#inicio" class="menu-link">Início</a>
+    <a href="#receita" class="menu-link">Receita</a>
+    <a href="#historia" class="menu-link">História</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio">
+    <h1>Início</h1>
+    <p>Bem-vindo ao portal do Baião de Dois! Aqui você vai aprender a preparar essa deliciosa iguaria típica do Nordeste, diretamente de Ceará, e ainda conhecer sua história e tradição.</p>
+    <img class="bolo" src="bolo.jpg" alt="">
+</section>
+
+  <section id="receita">
+    <h1>Receita do Baião de Dois</h1>
+    
+    <h2>Ingredientes</h2>
+    <ul>
+      <li>2 xícaras de arroz</li>
+      <li>2 xícaras de feijão verde ou feijão de corda (já cozido, mas sem muito caldo)</li>
+      <li>300 g de carne seca (dessalgada e desfiada)</li>
+      <li>150 g de queijo coalho em cubos</li>
+      <li>1 linguiça calabresa (opcional)</li>
+      <li>2 colheres de sopa de manteiga de garrafa</li>
+      <li>1 cebola picada</li>
+      <li>2 dentes de alho picados</li>
+      <li>1 tomate picado</li>
+      <li>1 pimentão pequeno picado</li>
+      <li>Cheiro-verde a gosto</li>
+      <li>Sal e pimenta-do-reino a gosto</li>
+    </ul>
+
+    <h2>Modo de Preparo</h2>
+    <ol>
+      <li>Prepare o feijão: Cozinhe o feijão verde ou de corda até ficar macio, mas não desmanchar. Escorra quase todo o caldo, deixando só um pouco.</li>
+      <li>Refogue os temperos: Em uma panela grande, coloque a manteiga de garrafa, a cebola, o alho, o tomate e o pimentão. Deixe dourar.</li>
+      <li>Adicione as carnes: Acrescente a carne seca desfiada e a linguiça (se usar). Refogue bem.</li>
+      <li>Junte o arroz: Coloque o arroz cru na panela e misture para pegar o sabor.</li>
+      <li>Incorpore o feijão: Adicione o feijão cozido junto com um pouco da água do cozimento.</li>
+      <li>Cozinhe: Acrescente água suficiente para cozinhar o arroz. Ajuste o sal e pimenta.</li>
+      <li>Finalização: Quando o arroz estiver quase pronto, adicione o queijo coalho em cubos. Misture levemente.</li>
+      <li>Servir: Finalize com cheiro-verde picado e, se quiser, mais um fio de manteiga de garrafa.</li>
+    </ol>
+
+    <h2>Dicas</h2>
+    <ul>
+      <li>Prefira feijão verde ou feijão-de-corda. Cozinhe até ficar macio, mas sem desmanchar. Deixe um pouco do caldo para dar cremosidade.</li>
+      <li>É o segredo do sabor nordestino. Se não tiver, pode substituir por óleo, mas o gosto não será o mesmo.</li>
+      <li>Deixe a carne de molho por algumas horas ou de um dia para o outro, trocando a água algumas vezes. Isso evita excesso de sal.</li>
+    </ul>
+  </section>
+
+  <section id="historia">
+    <h1>História</h1>
+    <p>O baião de dois é um prato tradicional do Nordeste brasileiro, com história que atravessa gerações. Feito com arroz, feijão-de-corda ou feijão verde, carne seca, queijo coalho e temperos como manteiga de garrafa, cebola e alho, é servido quente e apreciado tanto no dia a dia quanto em festas típicas da região. Surgiu como uma forma de aproveitar ingredientes locais, combinando a tradição indígena do feijão com influências da cozinha portuguesa e africana. Com o tempo, tornou-se símbolo da culinária nordestina, representando sabor, acolhimento e a cultura da região.</p>
+  </section>
+</main>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('.menu-link');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 100;
+      if (pageYOffset >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('active');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
